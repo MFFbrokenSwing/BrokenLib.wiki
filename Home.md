@@ -42,5 +42,5 @@ And add the library as a dependency :
 
 What does provide this library ?
 
-[Notification system](https://github.com/MFFbrokenSwing/BrokenLib/wiki/Notifications-system)
-[Network wrapper](https://github.com/MFFbrokenSwing/BrokenLib/wiki/Network-Wrapper)
+* [Notification system](https://github.com/MFFbrokenSwing/BrokenLib/wiki/Notifications-system)
+* [Network wrapper](https://github.com/MFFbrokenSwing/BrokenLib/wiki/Network-Wrapper)
