@@ -37,3 +37,10 @@ And add the library as a dependency :
     <version>0.1.0-SNAPSHOT</version>
 </dependency>
 ```
+
+## Content
+
+What does provide this library ?
+
+[Notification system](https://github.com/MFFbrokenSwing/BrokenLib/wiki/Notifications-system)
+[Network wrapper](https://github.com/MFFbrokenSwing/BrokenLib/wiki/Network-Wrapper)
